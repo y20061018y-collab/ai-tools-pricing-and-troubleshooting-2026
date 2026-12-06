@@ -2,7 +2,7 @@
 
 > 一份面向国内开发者和重度 AI 用户的实用文档库：2026 年最新官方套餐价格、模型权益对照、Stripe 拒付错误码排查、各平台开通常见问题。由独立开发者维护，持续更新，欢迎 Star 和 PR 纠错。
 
-**最后更新：2026-12-01** ｜ 数据口径：各平台官网公开定价
+**最后更新：2026-12-06** ｜ 数据口径：各平台官网公开定价 ｜ 在线版汇总：[aethor1s.com/guides](https://aethor1s.com/guides?from=github)
 
 ---
 
@@ -57,6 +57,12 @@
 - [Cursor Premium 开通与排障](docs/cursor-guide.md)：Premium vs Plus 用量差异、第三方模型 API 计费方式、团队版坑位
 - [通用安全与防封号清单](docs/security-checklist.md)：一卡多充为什么连坐、什么操作会触发风控、掉订阅怎么定性
 
+### 在线图文对比版（持续同步更新）
+
+- [2026 国内充值 ChatGPT Plus 的 4 种方式对比](https://aethor1s.com/guides/chatgpt-plus-topup?from=github)：官方卡、虚拟卡、拼车号与一客一卡免账密代充成本/风险对照
+- [Claude Pro 封号原因与免账密安全升级指南](https://aethor1s.com/guides/claude-pro-ban-prevention?from=github)：拆解 4 大风控雷区与 Claude Code 防封守则
+- [Cursor Premium 国内订阅与续费教程](https://aethor1s.com/guides/cursor-premium-topup?from=github)：免账密 Stripe 链接直充流程与各档位权益对比
+
 ## 五、常见问题（FAQ）
 
 **Q：虚拟卡充值为什么建议"一客一卡"？**
@@ -72,4 +78,4 @@ A：会。所有平台默认开启自动续费。如果通过虚拟卡支付，�
 
 ## 关于本库维护者
 
-本库由独立开发者 [Aethor1s](https://aethor1s.com) 维护。我同时提供 AI 订阅一客一卡正规代充协助与全栈外包开发（AI 应用、微信小程序、Web/SaaS），有报错排查或开发需求可以在[我的主页](https://aethor1s.com)扫码联系。觉得文档有用欢迎 Star，纠错和补充请直接提 PR / Issue。
+本库由独立开发者 [Aethor1s](https://aethor1s.com/?from=github) 维护。我同时提供 AI 订阅「一客一卡」免账密正规代充协助（支持支付宝在线直付 / 闲鱼担保，30 天质保）与全栈外包开发（AI 应用、微信小程序、Web/SaaS），有报错排查或开发需求可以在[我的主页](https://aethor1s.com/?from=github)查看详情或扫码联系。觉得文档有用欢迎 Star，纠错和补充请直接提 PR / Issue。
